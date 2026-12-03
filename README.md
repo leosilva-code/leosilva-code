@@ -63,19 +63,6 @@ Gosto de aprender continuamente, explorar novas ferramentas e transformar ideias
 - Hardware e arquitetura de computadores.
 - Lógica de programação, análise e manutenção de código.
 
-## 🏅 Certificações
-
-Certificações e cursos concluídos, emitidos pela **Cisco** e disponibilizados por meio da plataforma Credly:
-
-| Certificação | Emissão |
-| :--- | :--- |
-| **Computer Hardware Basics** — Cisco | 04 fev. 2025 |
-| **Ethical Hacker** — Cisco | 14 mai. 2025 |
-| **Introduction to Cybersecurity** — Cisco | 28 fev. 2025 |
-| **Networking Basics** — Cisco | 23 mar. 2025 |
-
-🔗 [Acesse meu perfil de certificações na Credly](https://www.credly.com/users/leonardosilva)
-
 ## 🚀 Projetos
 
 Abaixo estão alguns projetos que desenvolvi e que representam minha experiência prática com programação e criação de soluções digitais.
